@@ -34,7 +34,7 @@ To put the reference allele in forward, only the first orientation is needed (th
 
 #### Missing orientations
 
-Some species lack some of the orientation information. When one of these flags is null, it is arbitrarily assumed to be forward; any inconsistencies will be flagged while checking against the reference sequence..
+Some species lack some of the orientation information. When one of these flags is null, it is arbitrarily assumed to be forward; any inconsistencies will be flagged while checking against the reference sequence.
 
 ### dbSNP data is stored in 0-base, but displayed as 1-base
 
