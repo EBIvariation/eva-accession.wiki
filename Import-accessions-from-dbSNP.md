@@ -58,7 +58,7 @@ In dbSNP variants may have no coordinates, contig coordinates only, or both chro
 
 In EVA we may need to store variants that use any coordinate system, and we favor GenBank contig accessions. Therefore, for those variants in dbSNP that at least have contig coordinates, we use [assembly reports like this one](ftp://ftp.ncbi.nih.gov/genomes/refseq/vertebrate_other/Gallus_gallus/all_assembly_versions/GCF_000002315.4_Gallus_gallus-5.0/GCF_000002315.4_Gallus_gallus-5.0_assembly_report.txt) to translate RefSeq accessions to GenBank, only if the sequence is identical.
 
-However, some contigs are no longer in use, such as [NT_455924.1](https://www.ncbi.nlm.nih.gov/nuccore/NT_455924.1). Those contigs won’t appear in assembly reports nor in any updated reference sequence (see the next section "[Checking against the reference sequence](#checking-against-the-reference-sequence")"). In this case we have to use the chromosome coordinates, linking them with the appropriate GenBank contig accession. 
+However, some contigs are no longer in use, such as [NT_455924.1](https://www.ncbi.nlm.nih.gov/nuccore/NT_455924.1). Those contigs won’t appear in assembly reports nor in any updated reference sequence (see the next section "[Checking against the reference sequence](#checking-against-the-reference-sequence)"). In this case we have to use the chromosome coordinates, linking them with the appropriate GenBank contig accession. 
 
 
 ## Checking against the reference sequence
