@@ -10,7 +10,7 @@ Since dbSNP and EVA have different architectures, it is necessary to transform d
 2. [Replacing sequence names](#replacing-sequence-names)
 3. [Checking against the reference sequence](#checking-against-the-reference-sequence)
 4. [Building the data model](#building-the-data-model)
-5. [Declustering and merging](#declustering-and-merging)
+5. [Declustering](#declustering)
 6. [Storing the results](#storing-the-results)
 
 
