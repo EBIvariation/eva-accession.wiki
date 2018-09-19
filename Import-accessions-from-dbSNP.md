@@ -85,27 +85,27 @@ Periodically, all submitted variants are compared, and for all those that share 
 
 Below there is a list of the fields of a clustered variant: 
 
-#### `accession`
+#### Accession
 
 Integer (64 bits). Numeric identifier for a clustered variant. This field stores the rs IDs.
 
-#### `taxonomyAccession`
+#### Taxonomy accession
 
 Integer. Non-authoritative taxonomy database: https://www.ncbi.nlm.nih.gov/taxonomy.
 
-#### `assemblyAccession`
+#### Assembly accession
 
 String. The clustered variant is mapped against this reference assembly.
 
-#### `contig`
+#### Contig
 
 String. GenBank contig accession if available, otherwise RefSeq contig accession.
 
-#### `start`
+#### Start
 
 Integer (64 bits). 1-base position of the variant.
 
-#### `type`
+#### Type
 
 [VariantType](https://github.com/EBIvariation/variation-commons/blob/develop/variation-commons-core/src/main/java/uk/ac/ebi/eva/commons/core/models/VariantType.java). One of SNV, DEL, INS, INDEL, TANDEM_REPEAT, SEQUENCE_ALTERATION,     NO_SEQUENCE_ALTERATION, MNV, SV, CNV.
 
@@ -115,61 +115,61 @@ dbSNP and EVA use different variant classifications: EVA uses the [Sequence Onto
 
 The mapping process also takes into account the alleles to make sure we are mapping to the right variant class.
 
-#### `validated`
+#### Validated
 
 Boolean. Will be ‘true’ if the variant was curated manually, and not only detected by computational methods. see https://www.ncbi.nlm.nih.gov/books/NBK21088/table/ch5.ch5_t4/?report=objectonly .
 
-#### `date`
+#### Created Date
 
 String. Date when the RS was created.
 
 ### Submitted Variant (SubSnp or SS)
 
-#### `accession`
+#### Accession
 
 Integer (64 bits). Numeric identifier for a submitted variant. This field stores the ss IDs.
 
-#### `clusteredVariantAccession`
+#### Clustered variant accession
 
 Integer (64 bits). If present, states the accession of the Clustered Variant in which this Submitted Variant is clustered. In other words, this is the rs ID where this ss ID is clustered, if any.
 
-#### `taxonomyAccession`
+#### Taxonomy accession
 
 Integer. Non-authoritative taxonomy database: https://www.ncbi.nlm.nih.gov/taxonomy.
 
-#### `referenceSequenceAccession`
+#### Reference sequence accession
 
 String. Any reference sequence, such as a genome assembly, gene sequence or transcriptome.
 
-#### `projectAccession`
+#### Project accession
 
 String. EVA study ID if available (starts with "PRJ"). Otherwise dbSNP batch (batch handle and batch ID joined with an underscore ‘_’).
 
-#### `contig`
+#### Contig
 
 String. Contig accession. Generally GenBank accessions, but may be RefSeq for special cases.
 
-#### `start`
+#### Start
 
 Integer (64 bits). 1-base position of the variant.
 
-#### `referenceAllele`
+#### Reference allele
 
 String. Reference allele. If assemblyMatch is true, it matches the reference sequence. 
 
-#### `alternateAllele`
+#### Alternate allele
 
 String. Single alternate allele related to this Submitted Variant Accession. Other alternate alleles could appear in the same position, linked to the same or to a different Submitted Variant Accession (read the [multiallelic section](#multiallelic) for more information).
 
-#### `supportedByEvidence`
+#### Supported by evidence
 
 Boolean. Will be 'true' if this submitted variant is supported by genotypes or frequencies.
 
-#### `assemblyMatch`
+#### Assembly match
 
 Boolean. Will be ‘true’ if there is no doubt the reference allele matches the reference sequence. ‘false’ might suggest a mismatch with the reference sequence, or that it couldn’t be found.
 
-#### `allelesMatch`
+#### Alleles match
 
 Boolean. Will be ‘true’ if there is no doubt the alleles are correct. ‘false’ if the strand orientation might be wrong or if the allele might be an artifact and thus the variant is not reliable.
 
@@ -182,15 +182,15 @@ As stated above, for multiallelic variants we split the alternate alleles into s
 
 These situation are flagged as an "alleles mismatch".
 
-#### `validated`
+#### Validated
 
 Boolean. Will be ‘true’ if the variant was curated manually, and not only detected by computational methods. see https://www.ncbi.nlm.nih.gov/books/NBK21088/table/ch5.ch5_t4/?report=objectonly .
 
-#### `date`
+#### Created date
 
 String. Date when the ss was created, or if it is not available, the date when the rs was created, or if it is not available, the date when the variant was imported to EVA.
 
-#### `version`
+#### Version
 
 Integer. Internal field to track updates, merges or deprecations.
 
