@@ -1,10 +1,8 @@
-# Main import stages
+dbSNP and EVA represent data differently, so it is necessary to transform dbSNP data in order to be able to ingest it into the EVA.
 
-Since dbSNP and EVA have different architectures, it is necessary to transform dbSNP data in order to be able to ingest it into the EVA.
+# Main import stages
 
 ![stages image](https://docs.google.com/a/ebi.ac.uk/drawings/d/sWoY7uBvjuaS_VV5GzwCW7A/image?w=602&h=351&rev=128&ac=1&parent=110tgr1kJq2JXNp50H2zl39LVQQmYKVPZDdWYRGP97Hs)
-
-# Main import stages
 
 1. [Preparing input](#preparing-input)
 2. [Replacing sequence names](#replacing-sequence-names)
