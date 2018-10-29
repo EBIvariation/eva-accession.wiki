@@ -175,9 +175,9 @@ Internally, dbSNP store one field for the reference allele and other field with 
 
 As stated above, for multiallelic variants we split the alternate alleles into separate variants. Sometimes it is not possible to differentiate which allele is reference or alternate. The most common examples would be:
 
-- The reference allele is not present in the alleles list ([example](https://www.ncbi.nlm.nih.gov/projects/SNP/snp_ref.cgi?searchType=adhoc_search&type=rs&rs=202335389)).
-- A missing orientation prevents from being 100% sure about the orientation of the alleles listed compared to the reference ([example](https://www.ncbi.nlm.nih.gov/projects/SNP/snp_ref.cgi?searchType=adhoc_search&type=rs&rs=796064871)). The flag "assembly match" can be helpful in understanding this case.
-- The orientation is wrong ([example](https://www.ncbi.nlm.nih.gov/projects/SNP/snp_ref.cgi?searchType=adhoc_search&type=rs&rs=rs136611820): ss266911375 has reverse "ss to rs" orientation and also reverse "snp to contig" orientation, which overall should result in forward orientation, and thus the contig allele "A" should be explicitly present in the alleles list "C/T". Also, the orientation flags and alleles in the other subsnps (ss266602754 and ss266911374) are incompatible with those of ss266911375, regardless of the orientation convention used).
+- The reference allele is not present in the alleles list ([example](https://www.ncbi.nlm.nih.gov/projects/SNP/snp_ref.cgi?searchType=adhoc_search&type=rs&rs=202335389): the alleles in ss275060734 "A/T" don't contain the reference allele "G", no matter what its orientation is).
+- A missing orientation prevents from being 100% sure about the orientation of the alleles listed compared to the reference ([example](https://www.ncbi.nlm.nih.gov/projects/SNP/snp_ref.cgi?searchType=adhoc_search&type=rs&rs=796064871): orientations shown as "NA"). The flag "assembly match" can be helpful in understanding these cases.
+- The orientation is wrong ([example](https://www.ncbi.nlm.nih.gov/projects/SNP/snp_ref.cgi?searchType=adhoc_search&type=rs&rs=rs136611820): ss266911375 has reverse "ss to rs" orientation and also reverse "snp to contig" orientation, which overall should result in forward orientation, and thus the contig allele "A" should be explicitly present in the alleles list "C/T". Also, the orientation flags and alleles in the other subsnps (ss266602754 and ss266911374) are incompatible with those of ss266911375, no matter what orientation convention is used).
 
 These situation are flagged as an "alleles mismatch".
 
