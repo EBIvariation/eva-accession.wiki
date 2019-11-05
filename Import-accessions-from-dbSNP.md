@@ -79,7 +79,7 @@ Different conventions are followed in dbSNP and EVA, which have to be taken into
 
 ### Clustered Variant (RefSnp or RS)
 
-Periodically, all submitted variants are compared, and for all those that share taxonomy, reference sequence, contig or chromosome, start position and variant class; a clustered variant is created to relate those submitted variants.
+Periodically, all submitted variants are compared, and for all those that share reference sequence, contig or chromosome, start position and variant class; a clustered variant is created to relate those submitted variants.
 
 Below there is a list of the fields of a clustered variant: 
 
@@ -122,6 +122,8 @@ Boolean. Will be ‘true’ if the variant was curated manually, and not only de
 String. Date when the RS was created.
 
 ### Submitted Variant (SubSnp or SS)
+
+Looking forward to EVA issuing SS IDs for submitted variants, only one SS ID will be assigned to all the variants that share the same project, reference sequence, contig or chromosome, start position, reference allele and alternate allele.
 
 #### Accession
 
