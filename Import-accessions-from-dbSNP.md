@@ -105,7 +105,7 @@ Integer (64 bits). 1-base position of the variant.
 
 #### Type
 
-[VariantType](https://github.com/EBIvariation/variation-commons/blob/develop/variation-commons-core/src/main/java/uk/ac/ebi/eva/commons/core/models/VariantType.java). One of SNV, DEL, INS, INDEL, TANDEM_REPEAT, SEQUENCE_ALTERATION,     NO_SEQUENCE_ALTERATION, MNV, SV, CNV.
+[VariantType](https://github.com/EBIvariation/variation-commons/blob/master/variation-commons-core/src/main/java/uk/ac/ebi/eva/commons/core/models/VariantType.java). One of SNV, DEL, INS, INDEL, TANDEM_REPEAT, SEQUENCE_ALTERATION,     NO_SEQUENCE_ALTERATION, MNV, SV, CNV.
 
 dbSNP and EVA use different variant classifications: EVA uses the [Sequence Ontology](http://www.sequenceontology.org/), whereas dbSNP has its own classification. However, they are similar enough so that we can do a mapping and not lose any information.
 
