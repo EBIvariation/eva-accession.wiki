@@ -121,6 +121,10 @@ Boolean. Will be ‘true’ if the variant was curated manually, and not only de
 
 String. Date when the RS was created.
 
+#### Mapping weight
+
+The number of loci that the RS maps to (**only populated when more than 1**). See [Database Tables definition of mapping weight](https://www.ncbi.nlm.nih.gov/books/NBK44455/#Build.Mapping_Weight) for details on what the mapping weight values mean.
+
 ### Submitted Variant (SubSnp or SS)
 
 Looking forward to EVA issuing SS IDs for submitted variants, only one SS ID will be assigned to all the variants that share the same project, reference sequence, contig or chromosome, start position, reference allele and alternate allele.
@@ -194,6 +198,10 @@ String. Date when the ss was created, or if it is not available, the date when t
 #### Version
 
 Integer. Internal field to track updates, merges or deprecations.
+
+#### Mapping weight
+
+The number of loci that the RS, that clusters this SS, maps to (**only populated when more than 1**). See [Database Tables definition of mapping weight](https://www.ncbi.nlm.nih.gov/books/NBK44455/#Build.Mapping_Weight) for details on what the mapping weight values mean.
 
 ### Other model considerations
 
